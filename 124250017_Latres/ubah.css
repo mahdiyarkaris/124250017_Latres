@@ -1,0 +1,62 @@
+.halaman-login {
+    background-color: #4a5aad;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.kotak-login {
+    background-color: #eef0f8;
+    width: 500px;
+    border-radius: 10px;
+    padding: 40px;
+    margin: auto;
+}
+.input-login {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.pesan-error {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+body{
+    background-color: #dce8ff;
+}
+
+.navbar-pustaka{
+    background-color: #3f5fbf;
+}
+
+.brand-pustaka{
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.navbar-pustaka .nav-link{
+    color: rgba(255,255,255,0.7); 
+}
+
+.judul-halaman{
+    font-weight: bold;
+}
+.kotak-form {
+    width: 650px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 40px;
+    padding-bottom: 10px;
+    margin: auto;
+    margin-top: 10px;
+}
+.id-ubah {
+    background-color: #e9ecef;
+    color: #6c757d;
+}
